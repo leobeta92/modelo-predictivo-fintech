@@ -2,3 +2,5 @@ item_sales.csv
 item_prices.csv
 data/data_dsmarket.zip
 data/.DS_Store
+bigquery_key
+bigquery_key/nuclio-bigquery-25769897253d.json
